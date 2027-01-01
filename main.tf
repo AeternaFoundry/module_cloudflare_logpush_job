@@ -6,6 +6,7 @@ resource "cloudflare_logpush_job" "logpush_jobs" {
   dataset                     = each.value.dataset
   enabled                     = each.value.enabled
   filter                      = each.value.filter
+  filter_attack_traffic       = each.value.filter_attack_traffic
   frequency                   = each.value.frequency
   kind                        = each.value.kind
   logpull_options             = each.value.logpull_options

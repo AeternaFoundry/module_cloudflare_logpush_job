@@ -8,6 +8,7 @@ Optional:
     - dataset
     - enabled
     - filter
+    - filter_attack_traffic
     - frequency
     - kind
     - logpull_options
@@ -26,6 +27,7 @@ EOT
     dataset                     = optional(string)
     enabled                     = optional(bool)
     filter                      = optional(string)
+    filter_attack_traffic       = optional(bool)
     frequency                   = optional(string)
     kind                        = optional(string)
     logpull_options             = optional(string)

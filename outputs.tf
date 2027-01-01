@@ -27,6 +27,10 @@ output "logpush_jobs_filter" {
   description = "Map of filter values across all logpush_jobs, keyed the same as var.logpush_jobs except keys with no filter are omitted"
   value       = { for k, v in cloudflare_logpush_job.logpush_jobs : k => v.filter if v.filter != null && length(v.filter) > 0 }
 }
+output "logpush_jobs_filter_attack_traffic" {
+  description = "Map of filter_attack_traffic values across all logpush_jobs, keyed the same as var.logpush_jobs except keys with no filter_attack_traffic are omitted"
+  value       = { for k, v in cloudflare_logpush_job.logpush_jobs : k => v.filter_attack_traffic if v.filter_attack_traffic != null }
+}
 output "logpush_jobs_frequency" {
   description = "Map of frequency values across all logpush_jobs, keyed the same as var.logpush_jobs except keys with no frequency are omitted"
   value       = { for k, v in cloudflare_logpush_job.logpush_jobs : k => v.frequency if v.frequency != null && length(v.frequency) > 0 }
